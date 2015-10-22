@@ -7,3 +7,6 @@
 * Enhanced failure management (e.g. for the adapters)
 * Implement enhanced reporting functionalities
 * Usability enhancements
+* Simplify the GUI (maybe create a basic and an advanced version)
+* Implement more fine-tuned user rights (now there's basically the administrator and the other users with restricted rights)
+* The Dashboard Widgets could be implemented by using Google Charts instead of Wicked-Charts (an example exists already)
